@@ -4,8 +4,7 @@
   <img src="coding-room-v9.gif" alt="Vicente Araújo's coding room" width="100%">
 </p>
 
-<h1 align="center">Hi, I'm Vicente 👋</h1>
-<p align="center">[Student / Developer] from [city, country]</p>
+<p align="center"> 42 School Student from Portugal, Porto </p>
 
 ## 🧑‍💻 About me
 - 🔭 Currently working on: **[project]**
@@ -14,8 +13,7 @@
 - 🥁 Outside code: **[drums, games, sports...]**
 
 ## 🛠️ Tech stack
-![Python](https://img.shields.io/badge/Python-8A5CD0?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-8A5CD0?style=for-the-badge&logo=javascript&logoColor=white)
+![C](https://img.shields.io/badge/C-8A5CD0?style=for-the-badge&logo=c&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-8A5CD0?style=for-the-badge&logo=git&logoColor=white)
 
 ## 🚀 Projects
