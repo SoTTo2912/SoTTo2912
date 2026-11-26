@@ -19,8 +19,8 @@
 ## 🚀 Projects
 | Project | What it does | Built with |
 |---|---|---|
-| [Name](https://github.com/YOUR-USERNAME/REPO) | [One line] | [Tools] |
-| [Name](https://github.com/YOUR-USERNAME/REPO) | [One line] | [Tools] |
+| [Libft](https://github.com/SoTTo2912/libft) | My Own Libft Library in C | Visual Studios |
+| [Printf](https://github.com/SoTTo2912/printf) | My Own Printf | Visual Studios |
 
 ## 📫 Find me
 [![Email](https://img.shields.io/badge/Email-8A5CD0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
