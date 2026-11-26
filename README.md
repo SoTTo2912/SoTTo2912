@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d2eb9f44-92fd-4364-817b-67ed948e1659" />
+
 <!--
 **SoTTo2912/SoTTo2912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
