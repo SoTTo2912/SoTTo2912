@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d2eb9f44-92fd-4364-817b-67ed948e1659" />
+<img width="1280" height="720" alt="coding-room-v9" src="https://github.com/user-attachments/assets/bc5407a0-70dd-42ea-91e4-cd915e9b0be5" />
 
 <!--
 **SoTTo2912/SoTTo2912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
